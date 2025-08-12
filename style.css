@@ -1,0 +1,47 @@
+body {
+    text-align: center;
+}
+
+.head {
+    display: flex;
+    
+    justify-content: center;
+    /* margin: 20%; */
+}
+
+.box {
+    height: 200px;
+    width: 200px;
+    border-radius: 20%;
+    background-color: bisque;
+    border: 10px solid black;
+    margin: 2rem;
+}
+
+.pink{
+    background-color: #e56997;
+}
+
+.lilac{
+    background-color: #bd97cb;
+}
+
+.gold{
+    background-color: #fbc740;
+}
+
+.cyan{
+    background-color: #66d2d6;
+}
+
+.head .flash{
+    background-color: white;
+}
+
+.user-flash {
+    background-color: green;
+}
+
+.wrong {
+    background-color: red;
+}
